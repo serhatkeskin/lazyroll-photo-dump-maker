@@ -1,0 +1,32 @@
+# Lazyroll
+
+> Photo dump maker for iPhone: pick up to 20 photos, see them in every template at once and save the slides. No watermark, no uploads, no account.
+
+This page is published by the people who make Lazyroll.
+
+- Platform: iOS 15+
+- Price: Free to download
+- Developer: Serhat Keskin
+- Web: https://apps.serhatkeskin.com/lazyroll/
+- App Store: https://apps.apple.com/app/id6851835021
+- Official website: https://apps.serhatkeskin.com/lazyroll/
+- Join the Android test: https://apps.serhatkeskin.com/#lazyroll
+
+## Why we think you will love it
+
+- Your photos in every template: Compare real results side by side before you decide.
+- Looks with character: Disposable flash, instant prints, contact sheets, scrapbook tape, receipts and more.
+- Clean output: Full-quality slides, no watermark, saved in posting order.
+- Private: Slides are made on the phone. Photos are never uploaded.
+
+## Is it for you?
+
+- Made for: Anyone who posts carousels and stories and would rather not build layouts by hand.
+- Good to know: It is a layout tool, not a retouching editor. Some templates need Lazyroll Plus to save, though you can preview them all first.
+
+## Questions
+
+- Is Lazyroll free? Part of the templates is free, with every editing tool. Lazyroll Plus unlocks saving with all of them, by subscription or a one-time purchase.
+- Does it add a watermark? No.
+- Are my photos uploaded? No. Slides are made on your phone and there is no account.
+- How many photos can I use? Up to 20.
